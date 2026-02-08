@@ -1,0 +1,82 @@
+print('============Your Bizzare Choices!============')
+
+Jonathan = 0
+Joseph = 0
+Jotaro = 0
+Josuke = 0
+
+print('Do you prefer Star Platinum, or The World?')
+print(  '1) Star Platinum')
+print(  '2) The World')
+Q1 = int(input('Enter answer:'))
+
+if Q1 == 1:
+  Jonathan += 1
+  Jotaro += 1
+  print('Jonathan and Jotaro +1.')
+elif Q1 == 2:
+  Joseph +=1 
+  Josuke +=1
+  print('Joseph and Josuke +1.')
+else:
+  print("You don't like neither of them.")
+
+print("Q2) Who would I want as my wife,")
+print('   1) Mariah')
+print('   2) Jolyne')
+print('   3) Bucciarati')
+print('   4) Tomoko')
+print('   5) Trisha...')
+Q2 = float(input('Enter answer:'))
+
+if Q2 == 1:
+  Jotaro += 2
+  print('Jotaro +2.')
+elif Q2 == 2:
+  Jonathan += 2
+  print('Jonathan +2.')
+elif Q2 == 3:
+  Joseph += 2
+  print('Joseph +2.')
+elif Q2 == 4:
+  Josuke += 2
+  print('Josuke +2')
+elif Q2 == 5:
+  print('Muda! (Giorno turns your penis into a worm, unable to properly use it the same ever again.)')
+else:
+  print("You'd prefer to stay single.")
+
+print('Q3) What is your favorite number?')
+print('   1) 7')
+print('   2) 18')
+print('   3) 27')
+print('   4) 4')
+print('   5) 90')
+Q3 = int(input('Enter answer:'))
+
+if Q3 == 1:
+  Josuke += 4
+  print('Josuke +4.')
+elif Q3 == 2:
+  Jonathan += 4
+  print('Jonathan +4.')
+elif Q3 == 3:
+  Jotaro += 4
+  print('Jotaro +4.')
+elif Q3 == 4:
+  print('You mumble under your breath "F-Four..." you feel something shift on your shoulder, N-NUMBER 6?! Upon seeing Number 6, you instantly reach out and hand him his favorite treat, he does not tell Mista.')
+elif Q3 == 5:
+  Joseph += 4
+  print('Joseph +4.')
+else:
+  Joseph += 4
+  print('Joseph rigs the game and takes the points for your misinput')
+
+print('Jonathan')
+print(Jonathan)
+print('Joseph')
+print(Joseph)
+print('Jotaro')
+print(Jotaro)
+print('Josuke')
+print(Josuke)
